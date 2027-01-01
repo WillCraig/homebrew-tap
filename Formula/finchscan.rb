@@ -5,7 +5,7 @@
 # finchscan is a read-only, offline scanner for Claude Desktop device-check traces
 # (Umber Finch, Glistening Summit, Sift, browser bridge manifests).
 #
-# This formula installs the prebuilt v0.1.0 release binary for:
+# This formula installs the prebuilt v0.1.1 release binary for:
 #   - macOS arm64
 #   - Linux x86-64
 #   - Linux arm64
@@ -17,24 +17,24 @@
 class Finchscan < Formula
   desc "Read-only offline scanner for Claude Desktop device-check traces"
   homepage "https://github.com/WillCraig/finchscan"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/WillCraig/finchscan/releases/download/v0.1.0/finchscan-macos-arm64"
-      sha256 "5fca43ae53ad3fc971df6900200246da8d05a1d643d62e6b50d6304dae0af62d"
+      url "https://github.com/WillCraig/finchscan/releases/download/v0.1.1/finchscan-macos-arm64"
+      sha256 "b823ac1a3a9826fddc932f79adf15d4dd2fad17d9be208289bd277d35763f5d0"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/WillCraig/finchscan/releases/download/v0.1.0/finchscan-linux-x64"
-      sha256 "91dba505783154c67c0b057355f9610c7be57af5e97ca02336e5e112b99ad9f2"
+      url "https://github.com/WillCraig/finchscan/releases/download/v0.1.1/finchscan-linux-x64"
+      sha256 "fef1d73f5d9cc0bc5cb8b53c005c4ea229cc68e38de48030c12f78a2bf64ccb4"
     end
     on_arm do
-      url "https://github.com/WillCraig/finchscan/releases/download/v0.1.0/finchscan-linux-arm64"
-      sha256 "18f1f1cc1cb71794e39c8dd687a5924ef8534a35dfd6f5a102fd3d6c9c663302"
+      url "https://github.com/WillCraig/finchscan/releases/download/v0.1.1/finchscan-linux-arm64"
+      sha256 "1c1780f73cf0d62734e50defdadb6c2f2779ad5aa056ddf22b837bb091971244"
     end
   end
 
